@@ -1,5 +1,6 @@
 ------------------示例代码----------------------
-`class Program
+`
+class Program
 {
 	static void Main(string[] args)
 	{
@@ -9,9 +10,11 @@
 		MyClass1 m = new MyClass1() { TestProp = "测试" };
 		var map = m.MapTo<MyClass2>();//
 	}
-}`	
+}
+`	
 ---------------------------------------------
-`[AutoMap(typeof(MyClass2))]//特性映射
+`
+[AutoMap(typeof(MyClass2))]//特性映射
 public class MyClass1
 {
 	public string Name { get; set; }
@@ -20,9 +23,11 @@ public class MyClass1
 public class MyClass2
 {
 	public string TestProp { get; internal set; }
-}`
+}
+`
 --------------------或者------------------------	
-`[AutoMapProfile]
+`
+[AutoMapProfile]
 public class AliensPersonProfile : Profile
 {	
 	public AliensPersonProfile()
@@ -30,5 +35,6 @@ public class AliensPersonProfile : Profile
 		//这里进行复杂的映射
 		CreateMap<MyClass2, MyClass1>().ForMember(t => t.Name, f => f.MapFrom(w => w.TestProp));
 	}	
-}`
+}
+`
 -----------------------------------------------	
