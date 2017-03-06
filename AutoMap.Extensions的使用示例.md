@@ -1,3 +1,6 @@
+
+**注意**：首先用nuget执行：```Install-Package Talk.AutoMap.Extensions```
+
 示例代码
 
 ***
