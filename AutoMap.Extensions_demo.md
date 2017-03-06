@@ -1,9 +1,8 @@
 [查看源码](https://github.com/zhaopeiym/Talk/tree/master/Talk.AutoMap.Extensions)
 
-使用：首先用nuget执行：```Install-Package Talk.AutoMap.Extensions```
-
-示例代码：
-
+示例代码： 
+ 
+先执行```Install-Package Talk.AutoMap.Extensions```
 ***
 
 ```
