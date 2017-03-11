@@ -4,7 +4,18 @@
  
 先执行```Install-Package Talk.AutoMap.Extensions```
 ***
-
+```
+[AutoMap(typeof(MyClass2))]//特性映射
+public class MyClass1
+{
+	public string Name { get; set; }
+	public string TestProp { get; set; }
+}
+public class MyClass2
+{
+	public string TestProp { get; internal set; }
+}
+```
 ```
 class Program
 {
@@ -17,22 +28,9 @@ class Program
 		var map = m.MapTo<MyClass2>();//
 	}
 }	
-```
+``` 
 ***
-```
-[AutoMap(typeof(MyClass2))]//特性映射
-public class MyClass1
-{
-	public string Name { get; set; }
-	public string TestProp { get; set; }
-}
-public class MyClass2
-{
-	public string TestProp { get; internal set; }
-}
-```	
-***
-或者
+复杂映射
 ```
 [AutoMapProfile]
 public class AliensPersonProfile : Profile
